@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wolle krempeln in Landsberg am Lech | Wollwerkstatt Pupeter</title>
+<meta name="description" content="Aus Ihrer gewaschenen Schafwolle machen wir Vlies, Kardenband und Dochtgarn. Lohnkrempeln in Landsberg am Lech, dazu Wolle im Shop.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23294536'/%3E%3Cpath d='M5 12q5 5 11 0t11 0M5 17q5 5 11 0t11 0M5 22q5 5 11 0t11 0' fill='none' stroke='%23F0ECE0' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/bitter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<p class="hinweis">Unverbindlicher Entwurf von ORDÉ, nicht die echte Website des Betriebs</p>
+<header class="leiste breite" id="oben">
+  <a class="name" href="#oben"><img src="bilder/logo.webp" alt="" width="240" height="190">Wollwerkstatt Pupeter</a>
+  <nav aria-label="Hauptmenü"><a href="#rechner">Preis</a><a href="#abgeben">Wolle abgeben</a><a href="#shop">Shop</a><a href="#werkstatt">Werkstatt</a></nav>
+  <a class="tel" href="tel:+498191941863">08191 941863</a>
+</header>
+<section class="start">
+  <div class="breite">
+    <h1>Wir krempeln Ihre Wolle.</h1>
+    <div class="dazu">
+      <p>Aus gewaschener Schafwolle wird Vlies, Kardenband oder Dochtgarn. In Landsberg am Lech.</p>
+      <a class="knopf" href="#rechner">Preis berechnen</a>
+    </div>
+  </div>
+  <canvas id="maschine" role="img" aria-label="Zeichnung einer laufenden Krempelmaschine: Links geht wirre Wolle hinein, vier Walzenpaare auf einer großen Trommel kämmen sie, rechts kommt ein glattes Band heraus"></canvas>
+  <button class="anhalten" id="anhalten" type="button">Maschine anhalten</button>
+</section>
+
+<main id="inhalt">
+<section class="lauf" id="durchlauf">
+  <div class="breite">
+    <div class="film"><video src="videos/durchlauf.mp4" poster="bilder/durchlauf.webp" muted loop playsinline preload="metadata" width="720" height="1280" aria-label="Video: Rohe Wolle läuft durch die Krempelmaschine und wird am Ende als Band aufgewickelt"></video><button type="button">Anhalten</button></div>
+    <div>
+      <h2>Einmal durch die Maschine</h2>
+      <div class="schritte">
+        <button type="button" data-von="0"><b>Auflegen</b><span>Die gewaschene Wolle kommt auf den Tisch und läuft ein.</span></button>
+        <button type="button" data-von="4"><b>Krempeln</b><span>Die Walzen lösen sie bis zur einzelnen Faser auf.</span></button>
+        <button type="button" data-von="14"><b>Abnehmen</b><span>Hinten kommt die Wolle als loses, gleichmäßiges Band heraus.</span></button>
+        <button type="button" data-von="18"><b>Aufwickeln</b><span>Das Kardenband wird zum Wickel. Fertig zum Spinnen.</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="arten breite" id="krempeln">
+  <h2>Was aus Ihrer Wolle wird</h2>
+  <div class="reihe">
+    <article><img src="bilder/vlies.webp" alt="Helles Vlies, auf einem Holzboden ausgerollt" width="1000" height="1333" loading="lazy">
+      <h3>Vlies</h3><p>Zum Filzen, als Füllung für Stepp- und Patchworkdecken oder als Stopfwolle. Auf Wunsch genau nach Gewicht.</p></article>
+    <article><img src="bilder/kardenband.webp" alt="Ein Wickel Kardenband auf einer alten Holztruhe" width="1000" height="1333" loading="lazy">
+      <h3>Kardenband</h3><p>Zum Spinnen von Hand. Sie müssen es vorher nicht mehr vorstrecken.</p></article>
+    <article><div class="film"><video src="videos/dochtgarn.mp4" poster="bilder/dochtgarn.webp" muted loop playsinline preload="none" width="720" height="1280" aria-label="Video: Dochtgarn wird auf Holzspulen gewickelt"></video><button type="button">Anhalten</button></div>
+      <h3>Dochtgarn</h3><p>Zum Weben und Häkeln, zum Beispiel für Teppiche und Sitzauflagen. Ganz aus Schafwolle, ohne Schnur im Kern.</p></article>
+  </div>
+  <div class="zusatz">
+    <img src="bilder/guillotine.webp" alt="Die grüne Wollguillotine mit dunkler Wolle auf dem Band" width="900" height="1602" loading="lazy">
+    <div><h3>Sehr lange Wolle schneiden wir vorher</h3><p>Wolle von Skudden, Heidschnucken und manchen Bergschafen ist zum Krempeln oft zu lang. Unsere Wollguillotine bringt sie auf die passende Länge.</p></div>
+  </div>
+</section>
+
+<form class="rechner" id="rechner">
+  <div class="breite zwei">
+    <div>
+      <h2>Was kostet das Krempeln?</h2>
+      <fieldset class="arten-wahl">
+        <legend>Was möchten Sie haben?</legend>
+        <label><input type="radio" name="art" value="vlies" checked><span>Vlies</span></label>
+        <label><input type="radio" name="art" value="band"><span>Kardenband</span></label>
+        <label><input type="radio" name="art" value="garn"><span>Dochtgarn</span></label>
+      </fieldset>
+      <label class="regler"><span>Wie viel Wolle bringen Sie? <output id="r-kg">5 kg</output></span>
+        <input type="range" name="kg" min="0.5" max="30" step="0.5" value="5"></label>
+      <label class="haken" id="r-mischen"><input type="checkbox" name="mischen"><span>Verschiedene Wollen mischen</span></label>
+    </div>
+    <div class="ausgabe">
+      <canvas id="r-wolle" aria-hidden="true"></canvas>
+      <div role="status"><p class="preis-gross" id="r-preis">ab 65 €</p>
+      <p><b id="r-rechnung">5 kg × 13 €</b></p><p id="r-info"></p></div>
+      <a class="knopf" href="tel:+498191941863">Anrufen und anmelden</a>
+      <p class="klein">Ab-Preise laut Preisliste. Muss die Wolle öfter gewolft werden, kommen 5 € je kg und Durchgang dazu. Mischungen mit Alpaka auf Anfrage. Gefärbte Wolle können wir nicht bearbeiten.</p>
+    </div>
+  </div>
+</form>
+
+<section class="abgeben" id="abgeben">
+  <div class="breite zwei">
+    <div>
+      <h2>So geben Sie Ihre Wolle ab</h2>
+      <ol>
+        <li><b>Waschen.</b> Die Wolle muss fettfrei sein. Wir waschen nicht selbst, geben Ihnen aber gern Hinweise oder helfen bei der Suche nach einer Wollwäscherei.</li>
+        <li><b>Lagern.</b> Selbst gewaschene Wolle muss danach eine Zeit lang liegen. Wie lange, hängt von der Temperatur ab.</li>
+        <li><b>Anliefererklärung ausfüllen.</b> Sie gehört zu jedem Auftrag.</li>
+        <li><b>Bringen.</b> Rufen Sie uns vorher kurz an.</li>
+      </ol>
+    </div>
+    <form class="pruefer" id="pruefer">
+      <h3>Ist Ihre Wolle so weit?</h3>
+      <p>Für Wolle, die Sie selbst gewaschen haben.</p>
+      <fieldset>
+        <legend>Wie warm lag sie durchgehend?</legend>
+        <label><input type="radio" name="grad" value="120" data-g="4"><span>mindestens 4 °C</span></label>
+        <label><input type="radio" name="grad" value="28" data-g="18" checked><span>mindestens 18 °C</span></label>
+        <label><input type="radio" name="grad" value="8" data-g="37"><span>mindestens 37 °C</span></label>
+      </fieldset>
+      <label class="datum">Seit wann liegt sie dort?<input type="date" name="seit"></label>
+      <p class="ergebnis" id="ergebnis" role="status">Bei mindestens 18 °C muss die Wolle 28 Tage liegen.</p>
+      <p class="ausnahme">Industriell gewaschen oder bei über 60 °C mit Reinigungsmittel? Dann ist laut Anliefererklärung keine Lagerzeit nötig.</p>
+    </form>
+  </div>
+</section>
+
+<section class="shop breite" id="shop">
+  <div class="kopfzeile"><h2>Wolle aus unserem Shop</h2><p>Jedes Stück gibt es nur einmal, außer Füllwolle. Gewaschen nur mit Soda.</p></div>
+  <ul>
+    <li><a href="https://wollwerkstatt-pupeter.de/produkt/kardenband-coburger-fuchs-nr-12/"><img src="bilder/shop-fuchs.webp" alt="" width="800" height="1067" loading="lazy"><b>Coburger Fuchs</b><span>Kardenband Nr. 12</span><span class="preis">37,45 €</span></a></li>
+    <li><a href="https://wollwerkstatt-pupeter.de/produkt/kardenband-waldschaf-braun/"><img src="bilder/shop-braun.webp" alt="" width="800" height="1067" loading="lazy"><b>Waldschaf Braun</b><span>Kardenband</span><span class="preis">ab 20,30 €</span></a></li>
+    <li><a href="https://wollwerkstatt-pupeter.de/produkt/kardenband-waldschaf-grau-26/"><img src="bilder/shop-grau.webp" alt="" width="800" height="1067" loading="lazy"><b>Waldschaf Grau</b><span>Kardenband 26</span><span class="preis">ab 18,20 €</span></a></li>
+    <li><a href="https://wollwerkstatt-pupeter.de/produkt/stopfwolle-lose-gemischt/"><img src="bilder/shop-fuellwolle.webp" alt="" width="800" height="1067" loading="lazy"><b>Füllwolle</b><span>lose, gemischt</span><span class="preis">8,50 €</span></a></li>
+  </ul>
+  <a class="still" href="https://wollwerkstatt-pupeter.de/shop/">Alle Produkte ansehen</a>
+</section>
+
+<section class="werkstatt" id="werkstatt">
+  <img class="weide" src="bilder/schafe.webp" alt="Helle und schwarze Schafe grasen auf einer Wiese" width="1600" height="1045" loading="lazy">
+  <div class="breite">
+    <h2>Seit fast 30 Jahren mit Schafen</h2>
+    <p class="gross-text">Lange blieb die Wolle unserer Schafe nach der Schur liegen. Deshalb haben wir die Werkstatt aufgebaut. Heute krempeln wir auch für Sie.</p>
+    <figure><img src="bilder/paar.webp" alt="Nina und Stefan Pupeter in Tracht" width="1000" height="1333" loading="lazy"><figcaption>Nina und Stefan Pupeter</figcaption></figure>
+    <figure><img src="bilder/reparatur.webp" alt="Arbeit an einer Walze in der eigenen Werkstatt" width="1500" height="844" loading="lazy"><figcaption>Reparaturen an den Maschinen machen wir selbst.</figcaption></figure>
+  </div>
+</section>
+
+<section class="kontakt breite" id="kontakt">
+  <h2>Rufen Sie uns an</h2>
+  <div>
+    <a class="nummer" href="tel:+498191941863">08191 941863</a>
+    <p>Mobil <a href="tel:+491757718117">0175 7718117</a><br><a href="mailto:kontakt@wollwerkstatt-pupeter.de">kontakt@wollwerkstatt-pupeter.de</a></p>
+  </div>
+  <p>Friedheim 1<br>86899 Landsberg am Lech<br>nahe A96 und B17</p>
+  <p class="luecke">Abgabezeiten: bitte ergänzen</p>
+</section>
+</main>
+<footer class="fuss"><div class="breite"><p>Wollwerkstatt Pupeter</p><p>Entwurf: Impressum, Datenschutz und AGB kommen aus der bestehenden Website.</p></div></footer>
+<script src="maschine.js"></script>
+<script src="faser.js"></script>
+<script src="rechner.js"></script>
+<script src="videos.js"></script>
+<script>
+(() => {
+  const f = document.getElementById('pruefer'), aus = document.getElementById('ergebnis'), TAG = 864e5;
+  const heute = () => { const d = new Date(); return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()); };
+  f.seit.max = new Date(heute()).toISOString().slice(0, 10);
+  function zeigen() {
+    const r = f.querySelector('[name=grad]:checked'), noetig = +r.value, seit = f.seit.valueAsNumber;
+    aus.className = 'ergebnis';
+    if (Number.isNaN(seit)) { aus.textContent = `Bei mindestens ${r.dataset.g} °C muss die Wolle ${noetig} Tage liegen.`; return; }
+    const tage = Math.round((heute() - seit) / TAG);
+    if (tage < 0) { aus.textContent = 'Das Datum liegt in der Zukunft.'; return; }
+    if (tage >= noetig) { aus.classList.add('gut'); aus.textContent = 'Ja, sie lag lange genug. Sie können uns anrufen.'; return; }
+    const bis = new Date(seit + noetig * TAG).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    aus.textContent = `Noch nicht ganz. Ab ${bis} ist sie so weit.`;
+  }
+  f.addEventListener('input', zeigen); f.addEventListener('submit', e => e.preventDefault()); zeigen();
+})();
+</script>
+</body>
+</html>
