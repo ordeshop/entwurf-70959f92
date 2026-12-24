@@ -12,18 +12,22 @@
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt</a>
-<p class="hinweis">Unverbindlicher Entwurf von ORDÉ, nicht die echte Website des Betriebs</p>
-<header class="leiste breite" id="oben">
-  <a class="name" href="#oben"><img src="bilder/logo.webp" alt="" width="240" height="190">Wollwerkstatt Pupeter</a>
-  <nav aria-label="Hauptmenü"><a href="#rechner">Preis</a><a href="#abgeben">Wolle abgeben</a><a href="#shop">Shop</a><a href="#werkstatt">Werkstatt</a></nav>
+<!--KOPF--><p class="hinweis">Unverbindlicher Entwurf von ORDÉ, nicht die echte Website des Betriebs</p>
+<header class="oberkante"><div class="leiste breite">
+  <a class="name" href="index.html"><img src="bilder/logo.webp" alt="" width="240" height="190">Wollwerkstatt Pupeter</a>
+  <nav aria-label="Hauptmenü"><a href="shop.html">Wolle kaufen</a><a href="index.html#rechner">Preis berechnen</a><a href="index.html#abgeben">Wolle abgeben</a><a href="index.html#werkstatt">Werkstatt</a></nav>
   <a class="tel" href="tel:+498191941863">08191 941863</a>
-</header>
+  <a class="korb" href="warenkorb.html" aria-label="Warenkorb"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.5h17l-1.8 9.2a2 2 0 0 1-2 1.6H7.3a2 2 0 0 1-2-1.6zM8 9.5l3-6M16 9.5l-3-6M9.5 13.5v3M14.5 13.5v3"/></svg><span class="zahl" hidden></span></a>
+  <details class="menue"><summary aria-label="Menü"><i></i><i></i></summary><div><a href="shop.html">Wolle kaufen</a><a href="index.html#rechner">Preis berechnen</a><a href="index.html#abgeben">Wolle abgeben</a><a href="index.html#werkstatt">Werkstatt</a><a href="index.html#kontakt">Kontakt</a><a href="tel:+498191941863">08191 941863</a></div></details>
+</div></header><!--/KOPF-->
+<div id="oben"></div>
 <section class="start">
   <div class="breite">
     <h1>Wir krempeln Ihre Wolle.</h1>
     <div class="dazu">
       <p>Aus gewaschener Schafwolle wird Vlies, Kardenband oder Dochtgarn. In Landsberg am Lech.</p>
       <a class="knopf" href="#rechner">Preis berechnen</a>
+      <a class="zweit" href="shop.html">Fertige Wolle kaufen</a>
     </div>
   </div>
   <canvas id="maschine" role="img" aria-label="Zeichnung einer laufenden Krempelmaschine: Links geht wirre Wolle hinein, vier Walzenpaare auf einer großen Trommel kämmen sie, rechts kommt ein glattes Band heraus"></canvas>
@@ -44,6 +48,17 @@
       </div>
     </div>
   </div>
+</section>
+
+<section class="shop breite" id="shop">
+  <div class="kopfzeile"><h2>Fertige Wolle, direkt aus der Werkstatt</h2><p>Von Schafen aus der Region und nur mit Soda gewaschen. Jeden Wickel gibt es genau einmal.</p></div>
+  <ul class="waren"><!--WAREN-->
+    <li data-art="Kardenband"><a href="produkt/waldschaf-braun.html"><span class="foto"><img src="bilder/shop/waldschaf-braun-1.webp" alt="" loading=lazy><img src="bilder/shop/waldschaf-braun-2.webp" alt="" loading=lazy></span><b>Waldschaf Braun</b><span>Kardenband</span><span class="preis">ab 20,30 €<small>70 €/kg</small></span></a></li>
+    <li data-art="Kardenband"><a href="produkt/coburger-fuchs-20.html"><span class="foto"><img src="bilder/shop/coburger-fuchs-20-1.webp" alt="" loading=lazy></span><b>Coburger Fuchs</b><span>Kardenband Nr. 20</span><span class="preis">ab 31,15 €<small>70 €/kg</small></span></a></li>
+    <li data-art="Kardenband"><a href="produkt/waldschaf-grau.html"><span class="foto"><img src="bilder/shop/waldschaf-grau-1.webp" alt="" loading=lazy><img src="bilder/shop/waldschaf-grau-2.webp" alt="" loading=lazy></span><b>Waldschaf Grau</b><span>Kardenband Nr. 26</span><span class="preis">ab 18,20 €<small>70 €/kg</small></span></a></li>
+    <li data-art="Kardenband"><a href="produkt/milchschaf-grau.html"><span class="foto"><img src="bilder/shop/milchschaf-grau-1.webp" alt="" loading=lazy><img src="bilder/shop/milchschaf-grau-2.webp" alt="" loading=lazy></span><b>Milchschaf Grau</b><span>Kardenband Nr. 40</span><span class="preis">ab 16,62 €<small>95 €/kg</small></span></a></li>
+<!--/WAREN--></ul>
+  <a class="knopf" href="shop.html">Alle Wolle ansehen</a>
 </section>
 
 <section class="arten breite" id="krempeln">
@@ -93,7 +108,7 @@
       <ol>
         <li><b>Waschen.</b> Die Wolle muss fettfrei sein. Wir waschen nicht selbst, geben Ihnen aber gern Hinweise oder helfen bei der Suche nach einer Wollwäscherei.</li>
         <li><b>Lagern.</b> Selbst gewaschene Wolle muss danach eine Zeit lang liegen. Wie lange, hängt von der Temperatur ab.</li>
-        <li><b>Anliefererklärung ausfüllen.</b> Sie gehört zu jedem Auftrag.</li>
+        <li><b>Anliefererklärung ausfüllen.</b> Sie gehört zu jedem Auftrag. <a href="anliefererklaerung.html">Gleich hier ausfüllen</a></li>
         <li><b>Bringen.</b> Rufen Sie uns vorher kurz an.</li>
       </ol>
     </div>
@@ -113,24 +128,13 @@
   </div>
 </section>
 
-<section class="shop breite" id="shop">
-  <div class="kopfzeile"><h2>Wolle aus unserem Shop</h2><p>Jedes Stück gibt es nur einmal, außer Füllwolle. Gewaschen nur mit Soda.</p></div>
-  <ul>
-    <li><a href="https://wollwerkstatt-pupeter.de/produkt/kardenband-coburger-fuchs-nr-12/"><img src="bilder/shop-fuchs.webp" alt="" width="800" height="1067" loading="lazy"><b>Coburger Fuchs</b><span>Kardenband Nr. 12</span><span class="preis">37,45 €</span></a></li>
-    <li><a href="https://wollwerkstatt-pupeter.de/produkt/kardenband-waldschaf-braun/"><img src="bilder/shop-braun.webp" alt="" width="800" height="1067" loading="lazy"><b>Waldschaf Braun</b><span>Kardenband</span><span class="preis">ab 20,30 €</span></a></li>
-    <li><a href="https://wollwerkstatt-pupeter.de/produkt/kardenband-waldschaf-grau-26/"><img src="bilder/shop-grau.webp" alt="" width="800" height="1067" loading="lazy"><b>Waldschaf Grau</b><span>Kardenband 26</span><span class="preis">ab 18,20 €</span></a></li>
-    <li><a href="https://wollwerkstatt-pupeter.de/produkt/stopfwolle-lose-gemischt/"><img src="bilder/shop-fuellwolle.webp" alt="" width="800" height="1067" loading="lazy"><b>Füllwolle</b><span>lose, gemischt</span><span class="preis">8,50 €</span></a></li>
-  </ul>
-  <a class="still" href="https://wollwerkstatt-pupeter.de/shop/">Alle Produkte ansehen</a>
-</section>
-
 <section class="werkstatt" id="werkstatt">
-  <img class="weide" src="bilder/schafe.webp" alt="Helle und schwarze Schafe grasen auf einer Wiese" width="1600" height="1045" loading="lazy">
   <div class="breite">
-    <h2>Seit fast 30 Jahren mit Schafen</h2>
-    <p class="gross-text">Lange blieb die Wolle unserer Schafe nach der Schur liegen. Deshalb haben wir die Werkstatt aufgebaut. Heute krempeln wir auch für Sie.</p>
-    <figure><img src="bilder/paar.webp" alt="Nina und Stefan Pupeter in Tracht" width="1000" height="1333" loading="lazy"><figcaption>Nina und Stefan Pupeter</figcaption></figure>
-    <figure><img src="bilder/reparatur.webp" alt="Arbeit an einer Walze in der eigenen Werkstatt" width="1500" height="844" loading="lazy"><figcaption>Reparaturen an den Maschinen machen wir selbst.</figcaption></figure>
+    <img class="weide" src="bilder/schafe.webp" alt="Helle und schwarze Schafe grasen auf einer Wiese" width="1600" height="1045" loading="lazy">
+    <figure class="paar"><img src="bilder/paar.webp" alt="Nina und Stefan Pupeter in Tracht" width="1000" height="1333" loading="lazy"><figcaption>Nina und Stefan Pupeter</figcaption></figure>
+    <div class="geschichte"><h2>Seit fast 30 Jahren mit Schafen</h2>
+    <p class="gross-text">Lange blieb die Wolle unserer Schafe nach der Schur liegen. Deshalb haben wir die Werkstatt aufgebaut. Heute krempeln wir auch für Sie.</p></div>
+    <figure class="reparatur"><img src="bilder/reparatur.webp" alt="Arbeit an einer Walze in der eigenen Werkstatt" width="1500" height="844" loading="lazy"><figcaption>Reparaturen an den Maschinen machen wir selbst.</figcaption></figure>
   </div>
 </section>
 
@@ -144,7 +148,13 @@
   <p class="luecke">Abgabezeiten: bitte ergänzen</p>
 </section>
 </main>
-<footer class="fuss"><div class="breite"><p>Wollwerkstatt Pupeter</p><p>Entwurf: Impressum, Datenschutz und AGB kommen aus der bestehenden Website.</p></div></footer>
+<!--FUSS--><footer class="fuss"><div class="breite">
+  <div><b>Wollwerkstatt Pupeter</b><p>Friedheim 1<br>86899 Landsberg am Lech</p><p><a href="tel:+498191941863">08191 941863</a><br><a href="mailto:kontakt@wollwerkstatt-pupeter.de">kontakt@wollwerkstatt-pupeter.de</a></p></div>
+  <nav aria-label="Angebot"><a href="shop.html">Wolle kaufen</a><a href="index.html#rechner">Preis berechnen</a><a href="anliefererklaerung.html">Anliefererklärung</a></nav>
+  <nav aria-label="Rechtliches"><a href="versand.html">Versand und Zahlung</a><a href="agb.html">AGB und Widerruf</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav>
+</div></footer>
+<script src="waren.js"></script>
+<script src="shop.js"></script><!--/FUSS-->
 <script src="maschine.js"></script>
 <script src="faser.js"></script>
 <script src="rechner.js"></script>

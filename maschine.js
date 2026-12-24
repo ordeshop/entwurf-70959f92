@@ -39,7 +39,7 @@
     if (!schmal) {
       // so weit verkleinern, bis Überschrift und Knopf frei stehen
       const oben = b.top, rand = 22, bereich = document.createRange(); bereich.selectNodeContents(document.querySelector('h1'));
-      const t = bereich.getBoundingClientRect(), d = document.querySelector('.dazu .knopf').getBoundingClientRect();
+      const t = bereich.getBoundingClientRect(), d = document.querySelector('.dazu').getBoundingClientRect();
       const trifft = () => ox + 1108 * mass + 170 > d.left && oy + 178 * mass - 12 < d.bottom - oben + 12 ||
         paare.flat().some(([x, y, r]) => ox + (x - r) * mass < t.right + rand && oy + (y - r) * mass < t.bottom - oben + rand / 2);
       while (mass > .45 && trifft()) { mass *= .985; legen(); }
